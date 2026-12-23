@@ -2,7 +2,7 @@
 
 *22 e 23 de dezembro de 2026*
 
-O primeiro Ultron nasceu em abril e apostava em outro tipo de mercado. Rodou 24 horas em simulação e terminou com 0% de resultado. Parecia prudência.
+O primeiro Ultron nasceu em 2025 e apostava em outro tipo de mercado. Rodou 24 horas em simulação e terminou com 0% de resultado. Parecia prudência.
 
 Quando voltei ao código, o motivo era outro: ele aprovava as compras e nunca executava nenhuma. O zero não era cautela, era defeito.
 
